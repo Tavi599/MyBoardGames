@@ -27,7 +27,7 @@
         "simultaneous-action-selection"
       ],
       "bggMin": 2,
-      "bggRank": 677,
+      "bggRank": 672,
       "bggRating": 7,
       "bggRec": [
         3,
@@ -175,8 +175,8 @@
         "variable-player-powers"
       ],
       "bggMin": 1,
-      "bggRank": 7163,
-      "bggRating": 8.2,
+      "bggRank": 6332,
+      "bggRating": 8.1,
       "bggRec": [
         1,
         2,
@@ -475,7 +475,7 @@
         "worker-placement"
       ],
       "bggMin": 1,
-      "bggRank": 30,
+      "bggRank": 29,
       "bggRating": 8.1,
       "bggRec": [
         1,
@@ -650,7 +650,7 @@
         "melding-and-splaying"
       ],
       "bggMin": 2,
-      "bggRank": 337,
+      "bggRank": 340,
       "bggRating": 7.4,
       "bggRec": [
         2
@@ -721,7 +721,7 @@
         "variable-player-powers"
       ],
       "bggMin": 2,
-      "bggRank": 959,
+      "bggRank": 955,
       "bggRating": 7.4,
       "bggRec": [
         2,
@@ -783,7 +783,7 @@
         "tile-placement"
       ],
       "bggMin": 1,
-      "bggRank": 7598,
+      "bggRank": 7586,
       "bggRating": 7,
       "bggRec": [
         2,
@@ -852,7 +852,7 @@
         "take-that"
       ],
       "bggMin": 2,
-      "bggRank": 9607,
+      "bggRank": 9704,
       "bggRating": 6.2,
       "bggRec": [
         2,
@@ -933,7 +933,7 @@
       "bggTimeMin": 40,
       "bggTimeMax": 40,
       "bggRating": 7.2,
-      "bggRank": 1297,
+      "bggRank": 1293,
       "bggWeight": 1.8,
       "bggBest": [
         3
@@ -987,7 +987,7 @@
         "take-that"
       ],
       "bggMin": 2,
-      "bggRank": 1321,
+      "bggRank": 1316,
       "bggRating": 7,
       "bggRec": [
         2
@@ -1047,7 +1047,7 @@
         "worker-placement"
       ],
       "bggMin": 1,
-      "bggRank": 5317,
+      "bggRank": 5195,
       "bggRating": 7.3,
       "bggRec": [
         1,
@@ -1057,7 +1057,7 @@
       ],
       "bggTimeMax": 30,
       "bggTimeMin": 30,
-      "bggWeight": 2.3,
+      "bggWeight": 2.4,
       "byCount": {},
       "comment": "",
       "cover": "https://cf.geekdo-images.com/y56BJ_mADO2ORYwLaP8ktA__square200/img/T2Y_cQpd5pHWTm-YJUr8WrwrM-0=/200x200/filters:strip_icc()/pic8058626.png",
@@ -1115,7 +1115,7 @@
         "square-grid"
       ],
       "bggMin": 2,
-      "bggRank": 395,
+      "bggRank": 398,
       "bggRating": 7.4,
       "bggRec": [
         2,
@@ -1185,7 +1185,7 @@
         "tile-placement"
       ],
       "bggMin": 1,
-      "bggRank": 278,
+      "bggRank": 280,
       "bggRating": 7.5,
       "bggRec": [
         1,
@@ -1444,7 +1444,7 @@
         "tile-placement"
       ],
       "bggMin": 2,
-      "bggRank": 202,
+      "bggRank": 195,
       "bggRating": 7.7,
       "bggRec": [
         2,
@@ -1511,7 +1511,7 @@
         "solo-solitaire-game"
       ],
       "bggMin": 1,
-      "bggRank": 6189,
+      "bggRank": 6248,
       "bggRating": 6.3,
       "bggRec": [
         1,
@@ -1568,7 +1568,7 @@
         "solo-solitaire-game"
       ],
       "bggMin": 1,
-      "bggRank": 205,
+      "bggRank": 207,
       "bggRating": 7.5,
       "bggRec": [
         1,
@@ -1578,7 +1578,7 @@
       ],
       "bggTimeMax": 30,
       "bggTimeMin": 30,
-      "bggWeight": 1.8,
+      "bggWeight": 1.9,
       "byCount": {
         "2": 7,
         "3": 8,
@@ -1646,7 +1646,7 @@
       "bggTimeMin": 30,
       "bggTimeMax": 60,
       "bggRating": 6.8,
-      "bggRank": 2134,
+      "bggRank": 2135,
       "bggWeight": 2,
       "bggBest": [
         3
@@ -1701,7 +1701,7 @@
         "variable-player-powers"
       ],
       "bggMin": 2,
-      "bggRank": 566,
+      "bggRank": 565,
       "bggRating": 7.1,
       "bggRec": [
         3,
@@ -1836,7 +1836,7 @@
         "take-that"
       ],
       "bggMin": 1,
-      "bggRank": 3507,
+      "bggRank": 3520,
       "bggRating": 6.7,
       "bggRec": [
         1,
@@ -1897,7 +1897,7 @@
         "voting"
       ],
       "bggMin": 3,
-      "bggRank": 437,
+      "bggRank": 443,
       "bggRating": 7.2,
       "bggRec": [
         4,
@@ -1972,7 +1972,7 @@
         "take-that"
       ],
       "bggMin": 2,
-      "bggRank": 4069,
+      "bggRank": 4060,
       "bggRating": 6.1,
       "bggRec": [
         3,
@@ -2108,7 +2108,7 @@
         "tags"
       ],
       "bggMin": 2,
-      "bggRank": 150,
+      "bggRank": 149,
       "bggRating": 7.7,
       "bggRec": [
         2,
@@ -2169,7 +2169,7 @@
         "variable-set-up"
       ],
       "bggMin": 2,
-      "bggRank": 1518,
+      "bggRank": 1523,
       "bggRating": 7,
       "bggRec": [
         2
@@ -2294,7 +2294,7 @@
         "variable-set-up"
       ],
       "bggMin": 1,
-      "bggRank": 49,
+      "bggRank": 50,
       "bggRating": 8,
       "bggRec": [
         1,
@@ -2369,7 +2369,7 @@
         "variable-set-up"
       ],
       "bggMin": 1,
-      "bggRank": 3250,
+      "bggRank": 3259,
       "bggRating": 6.8,
       "bggRec": [
         1,
@@ -2434,7 +2434,7 @@
         "tile-placement"
       ],
       "bggMin": 2,
-      "bggRank": 338,
+      "bggRank": 339,
       "bggRating": 7.3,
       "bggRec": [
         2
@@ -2553,14 +2553,14 @@
         "storytelling"
       ],
       "bggMin": 1,
-      "bggRank": 2841,
+      "bggRank": 2743,
       "bggRating": 7.8,
       "bggRec": [
         1
       ],
       "bggTimeMax": 60,
       "bggTimeMin": 30,
-      "bggWeight": 2.2,
+      "bggWeight": 2.1,
       "byCount": {},
       "comment": "",
       "cover": "https://cf.geekdo-images.com/s8nB_bnCj_nBdwMJZqsptA__square200/img/0dT9LLAJSC0oz_KYUfp9rr44sck=/200x200/filters:strip_icc()/pic8332322.png",
@@ -2588,7 +2588,10 @@
       ],
       "tags": [],
       "updated": "2026-09-12T23:12:27.075Z",
-      "weight": null
+      "weight": null,
+      "bggFamily": [
+        "thematic-games"
+      ]
     },
     {
       "added": "2026-09-12",
@@ -2622,7 +2625,7 @@
         "turn-order-stat-based"
       ],
       "bggMin": 1,
-      "bggRank": 212,
+      "bggRank": 214,
       "bggRating": 7.6,
       "bggRec": [
         1,
@@ -2915,7 +2918,7 @@
         "cooperative-game"
       ],
       "bggMin": 2,
-      "bggRank": 1764,
+      "bggRank": 1768,
       "bggRating": 6.8,
       "bggRec": [
         2,
@@ -2982,7 +2985,7 @@
         "take-that"
       ],
       "bggMin": 2,
-      "bggRank": 316,
+      "bggRank": 314,
       "bggRating": 7.5,
       "bggRec": [
         3,
@@ -3051,7 +3054,7 @@
         "random-production"
       ],
       "bggMin": 2,
-      "bggRank": 1413,
+      "bggRank": 1417,
       "bggRating": 6.6,
       "bggRec": [
         2,
@@ -3173,7 +3176,7 @@
         "take-that"
       ],
       "bggMin": 2,
-      "bggRank": 430,
+      "bggRank": 442,
       "bggRating": 7.5,
       "bggRec": [
         2
@@ -3236,7 +3239,7 @@
         "track-movement"
       ],
       "bggMin": 2,
-      "bggRank": 977,
+      "bggRank": 976,
       "bggRating": 7.1,
       "bggRec": [
         3,
@@ -3299,7 +3302,7 @@
         "solo-solitaire-game"
       ],
       "bggMin": 1,
-      "bggRank": 1359,
+      "bggRank": 1345,
       "bggRating": 7.4,
       "bggRec": [
         1,
@@ -3360,7 +3363,7 @@
         "tags"
       ],
       "bggMin": 2,
-      "bggRank": 605,
+      "bggRank": 604,
       "bggRating": 7.2,
       "bggRec": [
         2,
@@ -3423,7 +3426,7 @@
         "set-collection"
       ],
       "bggMin": 3,
-      "bggRank": 567,
+      "bggRank": 564,
       "bggRating": 7.1,
       "bggRec": [
         3,
@@ -3498,7 +3501,7 @@
         "team-based-game"
       ],
       "bggMin": 2,
-      "bggRank": 986,
+      "bggRank": 989,
       "bggRating": 7,
       "bggRec": [
         3,
@@ -3681,7 +3684,7 @@
         "paper-and-pencil"
       ],
       "bggMin": 1,
-      "bggRank": 4085,
+      "bggRank": 4080,
       "bggRating": 7.1,
       "bggRec": [
         1,
@@ -3746,7 +3749,7 @@
         "turn-order-progressive"
       ],
       "bggMin": 2,
-      "bggRank": 1958,
+      "bggRank": 1965,
       "bggRating": 6.6,
       "bggRec": [
         2,
@@ -3810,7 +3813,7 @@
         "variable-set-up"
       ],
       "bggMin": 2,
-      "bggRank": 602,
+      "bggRank": 600,
       "bggRating": 7.1,
       "bggRec": [
         2,
@@ -3869,8 +3872,8 @@
         "set-collection"
       ],
       "bggMin": 1,
-      "bggRank": 7561,
-      "bggRating": 6.9,
+      "bggRank": 7625,
+      "bggRating": 6.8,
       "bggRec": [
         1,
         2,
@@ -3939,7 +3942,7 @@
         "take-that"
       ],
       "bggMin": 2,
-      "bggRank": 253,
+      "bggRank": 250,
       "bggRating": 7.5,
       "bggRec": [
         2,
@@ -4058,14 +4061,13 @@
         "grid-coverage",
         "paper-and-pencil",
         "pattern-building",
-        "simultaneous-action-selection",
         "solo-solitaire-game",
         "square-grid",
         "take-that",
         "variable-set-up"
       ],
       "bggMin": 1,
-      "bggRank": 185,
+      "bggRank": 187,
       "bggRating": 7.5,
       "bggRec": [
         1,
@@ -4148,7 +4150,7 @@
         "variable-player-powers"
       ],
       "bggMin": 1,
-      "bggRank": 811,
+      "bggRank": 816,
       "bggRating": 6.9,
       "bggRec": [
         2,
@@ -4159,7 +4161,7 @@
       ],
       "bggTimeMax": 15,
       "bggTimeMin": 15,
-      "bggWeight": 1.8,
+      "bggWeight": 1.7,
       "byCount": {
         "2": 3,
         "3": 3
@@ -4210,7 +4212,7 @@
         "worker-placement"
       ],
       "bggMin": 2,
-      "bggRank": 3809,
+      "bggRank": 3817,
       "bggRating": 7.2,
       "bggRec": [
         2,
@@ -4278,7 +4280,7 @@
         "variable-player-powers"
       ],
       "bggMin": 2,
-      "bggRank": 472,
+      "bggRank": 481,
       "bggRating": 8.2,
       "bggRec": [
         2,
@@ -4333,7 +4335,7 @@
         "trick-taking"
       ],
       "bggMin": 3,
-      "bggRank": 3211,
+      "bggRank": 3207,
       "bggRating": 7,
       "bggRec": [
         3,
@@ -4392,7 +4394,7 @@
         "worker-placement"
       ],
       "bggMin": 2,
-      "bggRank": 5070,
+      "bggRank": 5017,
       "bggRating": 6.8,
       "bggRec": [
         2,
@@ -4457,7 +4459,7 @@
         "worker-placement"
       ],
       "bggMin": 1,
-      "bggRank": 747,
+      "bggRank": 745,
       "bggRating": 7.5,
       "bggRec": [
         1,
@@ -4529,7 +4531,7 @@
         "victory-points-as-a-resource"
       ],
       "bggMin": 1,
-      "bggRank": 215,
+      "bggRank": 216,
       "bggRating": 7.6,
       "bggRec": [
         1,
@@ -4589,7 +4591,7 @@
         "push-your-luck"
       ],
       "bggMin": 2,
-      "bggRank": 4524,
+      "bggRank": 4483,
       "bggRating": 6.6,
       "bggRec": [
         3,
@@ -4651,7 +4653,7 @@
         "variable-set-up"
       ],
       "bggMin": 1,
-      "bggRank": 1802,
+      "bggRank": 1788,
       "bggRating": 7.5,
       "bggRec": [
         1,
@@ -4719,7 +4721,7 @@
         "variable-set-up"
       ],
       "bggMin": 2,
-      "bggRank": 237,
+      "bggRank": 238,
       "bggRating": 7.6,
       "bggRec": [
         1,
@@ -4786,7 +4788,7 @@
         "storytelling"
       ],
       "bggMin": 1,
-      "bggRank": 796,
+      "bggRank": 785,
       "bggRating": 8.3,
       "bggRec": [
         1,
@@ -4861,8 +4863,8 @@
         "variable-player-powers"
       ],
       "bggMin": 1,
-      "bggRank": 879,
-      "bggRating": 7.5,
+      "bggRank": 873,
+      "bggRating": 7.4,
       "bggRec": [
         1
       ],
@@ -5072,7 +5074,7 @@
         "variable-set-up"
       ],
       "bggMin": 1,
-      "bggRank": 349,
+      "bggRank": 347,
       "bggRating": 7.9,
       "bggRec": [
         1,
@@ -5151,7 +5153,7 @@
         "set-collection"
       ],
       "bggMin": 2,
-      "bggRank": 244,
+      "bggRank": 245,
       "bggRating": 7.4,
       "bggRec": [
         2,
@@ -5214,7 +5216,7 @@
         "set-collection"
       ],
       "bggMin": 2,
-      "bggRank": 110,
+      "bggRank": 109,
       "bggRating": 7.9,
       "bggRec": [
         2
@@ -5279,7 +5281,7 @@
         "variable-set-up"
       ],
       "bggMin": 2,
-      "bggRank": 179,
+      "bggRank": 180,
       "bggRating": 7.5,
       "bggRec": [
         2
@@ -5342,7 +5344,7 @@
         "worker-placement"
       ],
       "bggMin": 2,
-      "bggRank": 190,
+      "bggRank": 191,
       "bggRating": 7.5,
       "bggRec": [
         2,
@@ -5389,6 +5391,7 @@
         3
       ],
       "bggFamily": [
+        "family-games",
         "strategy-games"
       ],
       "bggGenres": [
@@ -5407,7 +5410,7 @@
         "worker-placement-with-dice-workers"
       ],
       "bggMin": 2,
-      "bggRank": 251,
+      "bggRank": 252,
       "bggRating": 7.6,
       "bggRec": [
         2,
@@ -5477,7 +5480,7 @@
         "tile-placement"
       ],
       "bggMin": 2,
-      "bggRank": 1206,
+      "bggRank": 1210,
       "bggRating": 7.3,
       "bggRec": [
         2,
@@ -5599,7 +5602,7 @@
         "set-collection"
       ],
       "bggMin": 2,
-      "bggRank": 5687,
+      "bggRank": 5767,
       "bggRating": 7,
       "bggRec": [
         2,
@@ -5669,7 +5672,7 @@
         "variable-set-up"
       ],
       "bggMin": 1,
-      "bggRank": 814,
+      "bggRank": 819,
       "bggRating": 7.4,
       "bggRec": [
         1,
@@ -5735,7 +5738,7 @@
         "real-time"
       ],
       "bggMin": 1,
-      "bggRank": 4081,
+      "bggRank": 4077,
       "bggRating": 7.2,
       "bggRec": [
         1,
@@ -5798,7 +5801,7 @@
         "real-time"
       ],
       "bggMin": 1,
-      "bggRank": 5648,
+      "bggRank": 5688,
       "bggRating": 6.7,
       "bggRec": [
         1,
@@ -5856,7 +5859,7 @@
         "real-time"
       ],
       "bggMin": 1,
-      "bggRank": 5882,
+      "bggRank": 5903,
       "bggRating": 6.5,
       "bggRec": [
         1,
@@ -5919,7 +5922,7 @@
         "take-that"
       ],
       "bggMin": 2,
-      "bggRank": 31473,
+      "bggRank": 31727,
       "bggRating": 5.5,
       "bggRec": [
         3,
@@ -5988,7 +5991,7 @@
         "worker-placement-different-worker-types"
       ],
       "bggMin": 1,
-      "bggRank": 44,
+      "bggRank": 47,
       "bggRating": 8,
       "bggRec": [
         1,
@@ -6129,7 +6132,7 @@
         "turn-order-progressive"
       ],
       "bggMin": 1,
-      "bggRank": 38,
+      "bggRank": 40,
       "bggRating": 8,
       "bggRec": [
         1,
@@ -6196,7 +6199,7 @@
         "variable-player-powers"
       ],
       "bggMin": 2,
-      "bggRank": 2677,
+      "bggRank": 2647,
       "bggRating": 8.4,
       "bggRec": [
         2
@@ -6265,7 +6268,7 @@
         "turn-order-progressive"
       ],
       "bggMin": 1,
-      "bggRank": 123,
+      "bggRank": 125,
       "bggRating": 7.9,
       "bggRec": [
         1,
@@ -6337,7 +6340,7 @@
         "turn-order-progressive"
       ],
       "bggMin": 1,
-      "bggRating": 8.4,
+      "bggRating": 8.3,
       "bggRec": [
         1,
         2,
